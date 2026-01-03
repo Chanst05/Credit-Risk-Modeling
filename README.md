@@ -18,7 +18,7 @@ Given borrower and loan characteristics available at loan origination, predict w
 - Credit losses from defaulted loans
 
 ## Dataset
-- **Source:** LendingClub (Kaggle, open-source)
+- **Source:** LendingClub (Kaggle: https://www.kaggle.com/datasets/gabrieloliveirasan/lending-club-credit-risk)
 - **Observations:** ~160k+ loans after cleaning
 - **Target Variable:** `loan_status`
   - `0` → Non-default (Fully Paid)
